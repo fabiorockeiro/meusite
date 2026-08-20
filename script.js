@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // Quando o RockeiroBoard estiver publicado, basta preencher esta URL.
+    // Endereços públicos dos projetos destacados no portfólio.
     const PORTFOLIO_CONFIG = Object.freeze({
-        rockeiroBoardUrl: ""
+        rockeiroBoardUrl: "https://fabiorockeiro.com.br/rockeiroboard/"
     });
 
     const header = document.querySelector("[data-header]");
