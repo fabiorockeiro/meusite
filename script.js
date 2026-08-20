@@ -1,7 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // Quando o RockeiroBoard estiver publicado, basta preencher esta URL.
     const PORTFOLIO_CONFIG = Object.freeze({
-        rockeiroBoardUrl: ""
+        rockeiroBoardUrl: "/rockeiroboard/"
     });
 
     const header = document.querySelector("[data-header]");
