@@ -1,165 +1,158 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fábio Rockeiro - Portfólio</title>
+    <meta name="theme-color" content="#090a0c">
+    <meta name="description" content="Portfólio oficial de Fábio Rockeiro — desenvolvedor full stack, criador de produtos digitais e guitarrista da Banda SU7.">
+    <meta name="author" content="Fábio Rockeiro">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Fábio Rockeiro — Dev & Músico">
+    <meta property="og:description" content="Código, produto, design e rock no portfólio de Fábio Rockeiro.">
+    <meta property="og:url" content="https://fabiorockeiro.com.br/">
+    <meta property="og:image" content="https://fabiorockeiro.com.br/images/fabio-guitarra-marcha-2025.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://fabiorockeiro.com.br/">
     <link rel="icon" type="image/png" href="images/favicon.png">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Fábio Rockeiro — Dev & Músico</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Fábio Rockeiro",
+        "alternateName": "Fábio da Cunha Malafaia",
+        "url": "https://fabiorockeiro.com.br/",
+        "image": "https://fabiorockeiro.com.br/images/fabio-guitarra-marcha-2025.jpg",
+        "jobTitle": ["Desenvolvedor Full Stack", "Guitarrista da Banda SU7", "Designer", "Videomaker"],
+        "sameAs": ["https://www.instagram.com/brincarderock/"],
+        "knowsAbout": ["Desenvolvimento mobile", "Sistemas web", "PWA", "Inteligência Artificial", "Guitarra", "Design", "Edição de vídeo"]
+    }
+    </script>
 </head>
-
 <body>
-<canvas id="matrix-canvas"></canvas>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <div class="page-progress" aria-hidden="true"><span data-progress></span></div>
 
-<section id="intro">
-    <div class="intro-content">
-        <img src="images/profile.png" alt="Fábio Rockeiro" class="profile-pic">
-        <div class="intro-text">
-            <h1>Fábio Rockeiro</h1>
-            <hr >
-            <h3>Fábio da Cunha Malafaia</h3>
+    <header class="site-header" data-header>
+        <div class="shell header-inner">
+            <a class="brand" href="#inicio" aria-label="Fábio Rockeiro — início">
+                <span class="brand-symbol">FR<span>.</span></span>
+                <span class="brand-copy"><strong>FÁBIO ROCKEIRO</strong><small>DEV × MUSIC</small></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav" data-menu-toggle><span></span><span></span></button>
+            <nav class="site-nav" id="site-nav" aria-label="Navegação principal" data-nav>
+                <a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#musica">Música</a><a href="#servicos">Expertise</a>
+            </nav>
+            <a class="header-cta" href="https://wa.me/5565984077327?text=Olá%2C%20Fábio!%20Conheci%20seu%20portfólio%20e%20quero%20conversar." target="_blank" rel="noopener noreferrer">Vamos conversar <span aria-hidden="true">↗</span></a>
         </div>
-    </div>
-    <div class="description">
-                <p>💻 Desenvolvedor Fullstack</p>
-                <p>🎸 Músico: Guitarrista da banda 
-                    <a href="https://pertodopai.com.br/" target="_blank" class="zoomable-image-link">
-                        <img src="images/pertodopai.png" alt="Perto do Pai" class="zoomable-image">
+    </header>
+
+    <main id="main">
+        <section class="hero" id="inicio">
+            <div class="hero-backdrop" aria-hidden="true"></div>
+            <div class="shell hero-grid">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow"><span></span> Full Stack Developer & Guitarrista</p>
+                    <h1>CÓDIGO NA <em>MENTE.</em><br>ROCK NA <em>VEIA.</em></h1>
+                    <p class="hero-lead">Transformo ideias em produtos digitais com visão técnica, criatividade e a intensidade de quem vive o palco.</p>
+                    <div class="hero-actions">
+                        <a class="button button-light" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+                        <a class="button button-ghost" href="#musica"><span class="play-dot" aria-hidden="true">▶</span> Ver performances</a>
+                    </div>
+                    <a class="instagram-link" href="https://www.instagram.com/brincarderock" target="_blank" rel="noopener noreferrer" aria-label="Instagram verificado de Fábio Rockeiro">
+                        <span class="instagram-mark" aria-hidden="true">◎</span><span>@brincarderock</span>
+                        <svg class="verified-badge" viewBox="0 0 24 24" role="img" aria-label="Conta verificada"><path d="M12 1.7l2.15 1.46 2.58-.04.76 2.47 2.11 1.49-.84 2.44.83 2.45-2.11 1.48-.77 2.47-2.58-.04L12 17.33l-2.14-1.45-2.58.04-.77-2.47-2.11-1.48.83-2.45-.84-2.44L6.5 5.59l.76-2.47 2.58.04L12 1.7z"/><path class="check" d="M8.4 9.7l2.1 2.1 4.8-5"/></svg>
                     </a>
-                    
-                </p>
-                <p>🎨 Designer: Canva e I.A</p>
+                </div>
+                <div class="hero-portrait reveal" data-parallax>
+                    <div class="portrait-frame"><img src="images/fabio-guitarra-marcha-2025.jpg" alt="Fábio Rockeiro tocando guitarra no palco" width="1536" height="2048" fetchpriority="high"><div class="portrait-shade"></div></div>
+                    <p class="vertical-note">CUIABÁ • MT • BRASIL</p>
+                    <div class="hero-stamp" aria-hidden="true"><span>DEV</span><i>×</i><span>MUSIC</span></div>
+                    <div class="availability"><i></i><span>Disponível para<br><strong>novos projetos</strong></span></div>
+                </div>
             </div>
-</section>
+            <p class="hero-index" aria-hidden="true">01 / 05</p>
+        </section>
 
+        <div class="ticker" aria-label="Áreas de atuação"><div class="ticker-track">
+            <span>FULL STACK</span><i>✦</i><span>MOBILE</span><i>✦</i><span>WEB</span><i>✦</i><span>PWA</span><i>✦</i><span>DESIGN</span><i>✦</i><span>GUITARRA</span><i>✦</i>
+            <span aria-hidden="true">FULL STACK</span><i aria-hidden="true">✦</i><span aria-hidden="true">MOBILE</span><i aria-hidden="true">✦</i><span aria-hidden="true">WEB</span><i aria-hidden="true">✦</i><span aria-hidden="true">PWA</span><i aria-hidden="true">✦</i><span aria-hidden="true">DESIGN</span><i aria-hidden="true">✦</i><span aria-hidden="true">GUITARRA</span><i aria-hidden="true">✦</i>
+        </div></div>
 
-
-    <section id="menu">
-        <div class="tab dev-tab active" onclick="showSection('dev')">DEV</div>
-        <div class="tab music-tab" onclick="showSection('music')">MUSIC</div>
-        <div class="tab designer-tab" onclick="showSection('designer')">DESIGNER</div>
-        <div class="tab contact-tab" onclick="showSection('contact')">CONTATO</div>
-    </section>
-    <section id="dev" class="content-section active">
-    <div>
-        <h2>DEV Fullstack</h2>
-    </div>
-    <div class="dev-info">
-
-        <div class="skills-and-gallery">
-            <div class="dev-skills">
-                <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
-                <p>Atualmente, presto serviços na SIX TECNOLOGIA, fazendo manutenção em sistemas WEB e aplicações Android! Estou capacitado em várias linguagens e tecnologias, incluindo PHP, Kotlin, HTML, CSS, JavaScript, MySQL, IONIC e outras.</p>
-                <img src="images/logos1.png" alt="Logo">
-                <img src="images/logos2.png" alt="Logo">
+        <section class="intro section-pad" aria-labelledby="manifesto-title">
+            <div class="shell intro-grid">
+                <div class="section-number reveal">/ 01 &nbsp; MANIFESTO</div>
+                <div class="intro-title reveal"><h2 id="manifesto-title">EU NÃO ESCOLHI ENTRE <span>LÓGICA</span> E <span>ARTE.</span></h2></div>
+                <div class="intro-copy reveal"><p>Construí uma trajetória onde código, música e direção visual se potencializam. A imaginação abre caminhos; a programação transforma caminhos em soluções; a arte faz cada solução ser sentida.</p><div class="signature">Fábio Rockeiro <span>— criador multidisciplinar</span></div></div>
             </div>
-            
-            <div class="project-gallery">
-                <div id="prevBtn" class="nav-btn">❮</div>
-                <img src="images/sistema1.png" alt="Projeto Imagem" class="gallery-img">
-                <img src="images/sistema2.png" alt="Projeto Imagem" class="gallery-img active">
-                <img src="images/sistema3.png" alt="Projeto Imagem" class="gallery-img">
-                <img src="images/sistema4.png" alt="Projeto Imagem" class="gallery-img">
-                <img src="images/sistema5.png" alt="Projeto Imagem" class="gallery-img">
-                <div id="nextBtn" class="nav-btn">❯</div>
+            <div class="shell identity-grid">
+                <article class="identity-card identity-dev reveal"><div class="identity-image"><img src="images/fabio-startup-summit-2025.jpg" alt="Fábio Rockeiro no Startup Summit 2025" loading="lazy" decoding="async"></div><div class="identity-content"><span>01</span><h3>DESENVOLVEDOR</h3><p>Apps mobile, sistemas web e produtos que funcionam no mundo real.</p></div></article>
+                <article class="identity-card identity-music reveal"><div class="identity-image"><img src="images/fabio-guitarra-marcha-2026.jpg" alt="Fábio Rockeiro no palco com sua guitarra" loading="lazy" decoding="async"></div><div class="identity-content"><span>02</span><h3>MÚSICO</h3><p>Guitarrista da Banda SU7. Técnica, presença e uma vida movida pelo rock.</p></div></article>
+                <article class="identity-card identity-creative reveal"><div class="creative-orbit" aria-hidden="true"><span>AI</span><i></i><b>ART</b></div><div class="identity-content"><span>03</span><h3>CRIATIVO</h3><p>Design, vídeo, IA e repertório visual para entregar além do óbvio.</p></div></article>
             </div>
-        </div>
-    </div>
-</section>
+        </section>
 
-
-
-
-
-<section id="music" class="content-section">
-    <h2>MÚSICO</h2>
-    <div class="music-skill">
-    <div class="instagram-divs">
-
-    <img src="images/MUSIC.jpg" alt="Música" class="zoomable-image" style="border-radius: 15px;">
-        <div id="instagram-header">
-            <img src="images/instagram_logo.webp" alt="Instagram Logo" class="instagram-logo">
-            <span class="instagram-username">@brincarderock</span>
-            <img src="images/verified.png" alt="Verified Icon" class="verified-icon">
-            <a href="https://www.instagram.com/brincarderock/" target="_blank" class="follow-button">Follow</a>
-
-        </div>
-        <div id="instagram-feed">
-            <div data-mc-src="467cae2a-286a-4631-90f2-1e9471e99e25#instagram"></div>
-            <script src="https://cdn2.woxo.tech/a.js#6658156da9ae4e8ce37f29ef" async data-usrc></script>
-        </div>
-        
-    </div>
-    <div class="music-info">
-                <h3>EXPERIÊNCIA</h3>
-                <p>Além de guitarrista de uma banda de POP ROCK GOSPEL, já lecionei aulas de Violão, Guitarra e Percepção musical desde crianças à adultos! Também toquei em casamentos e gravei linhas de guitarra profissional em STUDIOS. Confira as músicas da nossa banda!</p>
-                <!-- Custom Audio Player -->
-                <div class="audio-player">
-                <a href="https://onerpm.link/401375019127" target="_blank">
-    <img src="images/pertodopai2.jpeg" alt="Perto do Pai" class="zoomable-image">
-</a>
-    <button id="playPauseBtn" class="playPauseBtn"><i class="fas fa-play"></i></button>
-    <div class="progress-bar" id="progressBar">
-    <h3>Na Presença do Senhor - PERTO DO PAI</h3>
-
-        <div id="progress"></div>
-    </div>
-    <div class="time" id="currentTime">0:00</div>
-</div>
-
+        <section class="projects section-pad" id="projetos" aria-labelledby="projects-title">
+            <div class="shell section-head reveal"><div><p class="section-number">/ 02 &nbsp; PROJETOS SELECIONADOS</p><h2 id="projects-title">PRODUTOS QUE<br><span>SAÍRAM DO PAPEL.</span></h2></div><p>Desenvolvimento com foco em experiência, confiabilidade e impacto — do primeiro fluxo à entrega.</p></div>
+            <article class="shell project-feature project-ponteiro reveal">
+                <div class="project-copy">
+                    <div class="project-meta"><span>CASE 01</span><span>ANDROID • PWA • WEB</span></div><p class="project-client">PONTEIRO ONLINE</p><h3>PONTO SEM<br><span>PERDER O RITMO.</span></h3>
+                    <p>Aplicativo Android e versão PWA para registro de ponto com operação offline e sincronização automática — inclusive no iPhone pelo navegador.</p>
+                    <ul class="feature-pills" aria-label="Recursos do Ponteiro Online"><li>Offline first</li><li>Geolocalização</li><li>Antifraude</li><li>Atestados</li><li>Relatórios</li></ul>
+                    <div class="project-actions"><a class="button button-light" href="https://ponteiro.online/PonteiroOnlineWeb/" target="_blank" rel="noopener noreferrer">Abrir PWA <span>↗</span></a><a class="text-link" href="https://play.google.com/store/apps/details?id=online.ponteiro&amp;hl=pt-BR" target="_blank" rel="noopener noreferrer">Ver na Google Play ↗</a><a class="text-link" href="https://ponteiro.online/" target="_blank" rel="noopener noreferrer">Site oficial ↗</a></div>
+                </div>
+                <div class="ponteiro-visual" aria-label="Telas do aplicativo Ponteiro Online">
+                    <div class="phone phone-back"><img src="images/projects/ponteiro-relatorios.png" alt="Tela de relatórios do Ponteiro Online" loading="lazy"></div><div class="phone phone-front"><img src="images/projects/ponteiro-ponto.png" alt="Tela de registro de ponto do Ponteiro Online" loading="lazy"></div><span class="visual-tag tag-offline">SYNC<br>AUTOMÁTICO</span><span class="visual-tag tag-secure">GEO +<br>ANTIFRAUDE</span>
+                </div>
+            </article>
+            <div class="shell projects-secondary">
+                <article class="project-card project-verspectiva reveal">
+                    <div class="project-card-top"><div class="app-identity"><img src="images/projects/verspectiva-logo.png" alt="Logo do Verspectiva"><span>VERSPECTIVA</span></div><span class="status-pill">EM DESENVOLVIMENTO</span></div>
+                    <div class="verspectiva-devices" aria-label="Verspectiva em celular e tablet"><div class="tablet"><img src="images/projects/verspectiva-tablet.png" alt="Verspectiva em um tablet" loading="lazy"></div><div class="mini-phone"><img src="images/projects/verspectiva-phone.png" alt="Verspectiva em um celular" loading="lazy"></div></div>
+                    <div class="project-card-copy"><p class="project-index">CASE 02 • FLUTTER</p><h3>ESTUDO QUE GANHA<br><span>NOVAS PERSPECTIVAS.</span></h3><p>Aplicativo autoral de leitura e estudo bíblico, responsivo e offline, com biblioteca, pesquisa, glossário e conteúdo sistemático.</p><span class="text-link muted-link">Projeto em evolução</span></div>
+                </article>
+                <article class="project-card project-rockeiroboard reveal">
+                    <div class="project-card-top"><div class="app-identity"><img src="images/projects/rockeiroboard-logo.png" alt="Logo do RockeiroBoard"><span>ROCKEIROBOARD</span></div><span class="status-pill status-violet">WEB LAUNCH BETA</span></div>
+                    <div class="rockeiroboard-preview"><img class="rb-desktop" src="images/projects/rockeiroboard-desktop.png" alt="RockeiroBoard em computador e tablet" loading="lazy"><img class="rb-mobile" src="images/projects/rockeiroboard-mobile.png" alt="RockeiroBoard no celular" loading="lazy"></div>
+                    <div class="project-card-copy"><p class="project-index">CASE 03 • PWA + ANDROID</p><h3>SUA ROTINA MERECE<br><span>UM GRANDE PALCO.</span></h3><p>Boards objetivos, assistente por voz, prazos, histórico e relatórios em uma experiência local-first criada para projetos reais.</p><a class="button button-violet is-disabled" href="#" data-rockeiroboard-link aria-disabled="true">Acesso em breve <span>↗</span></a></div>
+                </article>
             </div>
-    </div>
-</section>
+        </section>
 
-
-<section id="designer" class="content-section">
-    <div>
-        <h2>DESIGNER</h2>
-    </div>
-    <div class="designer-info">
-
-        <div class="skills-and-gallery">
-        <div class="designer-skills">
-                <p>Produzo conteúdo visual para redes sociais e já fiz freelance para igrejas, restaurantes e MMORPGs, utilizando diversas ferramentas, incluindo CANVAS e recursos de Inteligência Artificial.</p>                
+        <section class="story section-pad" id="trajetoria" aria-labelledby="story-title">
+            <div class="story-texture" aria-hidden="true"></div>
+            <div class="shell story-grid">
+                <div class="story-photo reveal"><img src="images/fabio-startup-atomic-2025.jpg" alt="Fábio Rockeiro e Filipe Bento no Startup Summit 2025" loading="lazy"><span>STARTUP SUMMIT • 2025</span></div>
+                <div class="story-content"><p class="section-number reveal">/ 03 &nbsp; TRAJETÓRIA</p><h2 id="story-title" class="reveal">ANTES DO CÓDIGO,<br><span>VEIO O SOM.</span></h2><p class="story-lead reveal">Comecei a aprender violão aos oito anos, na igreja. Desde então, música e tecnologia se tornaram duas linguagens para a mesma vontade: criar algo que mova pessoas.</p>
+                    <ol class="timeline"><li class="reveal"><span>08 ANOS</span><div><h3>O primeiro acorde</h3><p>Início no violão dentro da igreja.</p></div></li><li class="reveal"><span>10–11</span><div><h3>Formação musical</h3><p>Violão erudito e teoria avançada no Centro de Cultura Musical, em Santo Antônio de Pádua — RJ.</p></div></li><li class="reveal"><span>14 ANOS</span><div><h3>A guitarra encontra o caminho</h3><p>O som do Oficina G3 vira a maior influência. Um workshop com Carlos Maranhão, endorser Tagima, intensifica essa escolha.</p></div></li><li class="reveal"><span>PALCOS</span><div><h3>CT107, Perto do Pai e SU7</h3><p>Uma história construída no rock e pop rock — hoje, como guitarrista da Banda SU7.</p></div></li><li class="reveal"><span>2027</span><div><h3>Tecnologia como profissão</h3><p>Análise e Desenvolvimento de Sistemas, com conclusão em 2027, e atuação full stack na SIX Tecnologia.</p></div></li></ol>
+                </div>
             </div>
-            <div class="project-gallery-designer">
-            <div id="prevBtnDesigner" class="nav-btn-designer">❮</div>
-            <img src="images/DESIGNER.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer2.png" alt="Projeto Imagem" class="gallery-img-designer active">
-            <img src="images/designer3.jpg" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer4.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer6.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer7.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer8.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer9.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer10.jpg" alt="Projeto Imagem" class="gallery-img-designer">
-            <img src="images/designer11.png" alt="Projeto Imagem" class="gallery-img-designer">
-            <div id="nextBtnDesigner" class="nav-btn-designer">❯</div>
-        </div>
-        <div class="designer-skills" >        
-            <img src="images/logos3.png" alt="Logo">
-        </div>
-        </div>
-    </div>
-</section>
+        </section>
 
-<section id="contact" class="content-section">
-    <h2>CONTATO</h2>
-    <p>Email: contato@fabiorockeiro.com.br</p>
-    <p>Telefone: (65)98407-7327</p>
-    <a href="https://wa.me/message/WETS6SMJANK6A1" target="_blank"><img src="images/qrcode.jpeg" alt="QR Code WhatsApp" class="img-whatsapp"></a>
-</section>
+        <section class="music section-pad" id="musica" aria-labelledby="music-title">
+            <div class="shell section-head music-head reveal"><div><p class="section-number">/ 04 &nbsp; MÚSICA</p><h2 id="music-title">APERTE O PLAY.<br><span>SINTA O PALCO.</span></h2></div><p>Performances reais, sem filtro de template: guitarra, banda e as referências que construíram meu som.</p></div>
+            <div class="shell video-grid">
+                <article class="video-card reveal"><div class="video-wrap"><video controls preload="metadata" poster="images/fabio-guitarra-marcha-2026.jpg"><source src="images/video-su7-diante-de-ti.mp4" type="video/mp4">Seu navegador não suporta vídeo HTML5.</video></div><div class="video-info"><span>AO VIVO • BANDA SU7</span><h3>Diante de Ti — solo ao vivo</h3><p>Show Gospel Pedra 90, Cuiabá</p></div></article>
+                <article class="video-card reveal"><div class="video-wrap"><video controls preload="metadata" poster="images/fabio-guitarra-marcha-2025.jpg"><source src="images/video-solo-agua-viva.mp4" type="video/mp4">Seu navegador não suporta vídeo HTML5.</video></div><div class="video-info"><span>SOLO COVER • OFICINA G3</span><h3>Água Viva — solo cover</h3><p>Uma homenagem à minha maior influência musical</p></div></article>
+            </div>
+            <div class="shell music-footer reveal"><p>ROCK • POP ROCK • WORSHIP</p><a class="instagram-link large" href="https://www.instagram.com/brincarderock" target="_blank" rel="noopener noreferrer">Mais música no @brincarderock<svg class="verified-badge" viewBox="0 0 24 24" aria-label="Conta verificada"><path d="M12 1.7l2.15 1.46 2.58-.04.76 2.47 2.11 1.49-.84 2.44.83 2.45-2.11 1.48-.77 2.47-2.58-.04L12 17.33l-2.14-1.45-2.58.04-.77-2.47-2.11-1.48.83-2.45-.84-2.44L6.5 5.59l.76-2.47 2.58.04L12 1.7z"/><path class="check" d="M8.4 9.7l2.1 2.1 4.8-5"/></svg><span>↗</span></a></div>
+        </section>
 
+        <section class="services section-pad" id="servicos" aria-labelledby="services-title">
+            <div class="shell services-grid"><div class="services-title reveal"><p class="section-number">/ 05 &nbsp; EXPERTISE</p><h2 id="services-title">UMA MENTE.<br><span>VÁRIOS PALCOS.</span></h2><p>Combino engenharia, repertório visual e IA para resolver problemas com mais velocidade e personalidade.</p></div>
+                <div class="service-list"><article class="service-item reveal"><span>01</span><div><h3>FULL STACK & MOBILE</h3><p>Aplicativos, PWAs e sistemas web responsivos, conectados e preparados para o uso real.</p></div><i>↗</i></article><article class="service-item reveal"><span>02</span><div><h3>PRODUTO & AUTOMAÇÃO</h3><p>Da ideia ao fluxo: arquitetura, integrações, dados, experiência e inteligência artificial.</p></div><i>↗</i></article><article class="service-item reveal"><span>03</span><div><h3>DESIGN & CANVA</h3><p>Banners, identidades, logos para streamers e peças de compra, venda e campanhas.</p></div><i>↗</i></article><article class="service-item reveal"><span>04</span><div><h3>VÍDEO & IMAGEM</h3><p>Videomakers para comunidades de games, edição de imagem e conteúdo que prende atenção.</p></div><i>↗</i></article></div>
+            </div>
+        </section>
 
+        <section class="contact" id="contato" aria-labelledby="contact-title"><div class="contact-bg" aria-hidden="true"></div><div class="shell contact-inner reveal"><p class="section-number">TEM UMA IDEIA?</p><h2 id="contact-title">VAMOS COLOCAR<br><span>NO PALCO.</span></h2><p>Projetos digitais, freelas criativos, música ou uma boa conversa sobre como transformar sua ideia em algo memorável.</p><div class="contact-actions"><a class="button button-light button-xl" href="https://wa.me/5565984077327?text=Olá%2C%20Fábio!%20Conheci%20seu%20portfólio%20e%20quero%20conversar." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp <span>↗</span></a><a class="contact-email" href="mailto:contato@fabiorockeiro.com.br">contato@fabiorockeiro.com.br <span>↗</span></a></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="shell footer-grid"><a class="brand footer-brand" href="#inicio"><span class="brand-symbol">FR<span>.</span></span><span class="brand-copy"><strong>FÁBIO ROCKEIRO</strong><small>DEV × MUSIC</small></span></a><p>Do código para o palco.<br>Do palco para o código.</p><div class="footer-links"><a href="https://www.instagram.com/brincarderock" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://wa.me/5565984077327" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="mailto:contato@fabiorockeiro.com.br">E-mail ↗</a></div><p class="copyright">© <span data-year></span> Fábio Rockeiro.<br>Feito com código, café e guitarra.</p></div></footer>
     <script src="script.js"></script>
-    <footer id="page-footer" class="footer">© 2024 Fábio Rockeiro - Todos os direitos reservados.</footer>
-
-
-
 </body>
-
 </html>
-
