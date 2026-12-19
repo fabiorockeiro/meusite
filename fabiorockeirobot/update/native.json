@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "native",
+  "version": "1.3.0",
+  "url": "https://github.com/fabiorockeiro/fabiorockeirobot-dist/releases/download/v1.3.0/FabioRockeiroBOT-1.3.0.zip",
+  "size": 1491478,
+  "sha256": "5e080f410372aebce3b5c7ee0fd7f71403f8e8dec430a789fd75d6c1c89ad707",
+  "sig": "PrFCFWpCdqOSSlefC+CtpeH6RAxUoPfDMSlY8l3LrHSvIdrDedg5Of1976XSa7hG2aJdvQcCF/dq+YqZ0/SCUBi+5eB1VeV6G17aarzquQ/t3HRRm7gAsA+FeeJi1YV5J4m7E1VdtuDqTbzX19aWIfdPD4sBYvZ46+lxdWtSNr7+OStfRhTSjuux1RdiS02zgBXXLSyNfCfpqN70TO/M/oLbIUF99dbdo4KuypwhLPpjcCVMcxVp32T49cZ4hH0QmbIevOtqPP0Tdf9thDn86TEWcFyvMXhC0RwdHGB5pUbhxByOrP5Rus+niiqaCwVkSJevk0f2WlJT7tS++B62Tg==",
+  "notes": "FabioRockeiroBOT 1.3.0",
+  "min_launcher": "1.0.0",
+  "published_at": "2026-12-19T19:01:36Z"
+}
